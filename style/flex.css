@@ -1,0 +1,60 @@
+.sedans{
+    background-color: hsl( 31, 77%, 53%);
+    padding: 50px;
+}
+.button-1{
+    color:hsl( 31, 77%, 53%) ;
+}
+body{
+    color: white;
+}
+.button-2{
+    color:hsl(184, 100%, 22%) ;
+}
+.button-3{
+    color:hsl(197, 100%, 13%) ;
+}
+.suvs{
+    background-color: hsl(184, 100%, 22%);
+    padding: 50px 60px 50px 50px;
+}
+.luxury{
+    background-color: hsl(197, 100%, 13%);
+    padding: 50px;
+}
+button{
+    border-radius: 20px;
+    width: 120px;
+    height: 35px;
+    border: 2px solid hsl(0, 0%, 95%);
+}
+button:hover{
+    background-color:transparent;
+    color: white;   
+}
+@media screen and (min-width: 1024px){
+    body{
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: bisque;
+}
+.container{
+    display: flex;
+    flex-direction: row;
+    height:480px;
+    width: 825px ;
+}
+.suvs, .sedans, .luxury{
+    padding: 40px;
+}
+p{
+    margin-bottom: 50px;
+    font-size: 17px;
+    display: inline-block;
+}
+h2{
+    margin: 20px 0px;
+}
+}
